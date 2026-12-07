@@ -4,7 +4,7 @@ An analysis report based on user interaction logs from **Chance Verse**, a colla
 
 - **Chance Verse Live Demo:** https://kk9590.github.io/chance-verse/ 
 - **Chance Verse Repository**: [chance-verse](https://github.com/kk9590/chance-verse)
-- **Notebook**: `chance-verse-behavior-analysis.ipynb`
+- **Notebook**: [chance-verse-behavior-analysis.ipynb](https://github.com/kk9590/chance-verse-behavior-analysis/blob/main/chance-verse-behavior-analysis.ipynb)
 
 ## About the Data & Scope
 
